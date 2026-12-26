@@ -4,10 +4,10 @@
     <display-name lang="el">ONE NEXT</display-name>
   </channel>
 
-  <programme start="20261226000000 +0200"
-             stop="20261227000000 +0200"
+  <programme start="20261227000000 +0200"
+             stop="20261228000000 +0200"
              channel="onenext">
-    <title lang="el">ONE NEXT XMAS [Κ]</title>
+    <title lang="el">[Κ] ONE NEXT XMAS</title>
     <desc lang="el">Χριστουγεννιάτικο πρόγραμμα του ONE NEXT με εορταστικό περιεχόμενο.</desc>
     <rating system="ONE NEXT">
       <value>Κ</value>
