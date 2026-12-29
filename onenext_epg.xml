@@ -51,11 +51,10 @@
     <title lang="el">[Κ12] DARKRUSH LIVE</title>
     <rating system="ONE NEXT"><value>Κ12</value></rating>
   </programme>
-
-  <programme start="20261231234500 +0200" stop="20270101000000 +0200" channel="onenext">
-    <title lang="el">[Κ] ONE NEXT XMAS</title>
-    <desc lang="el">Χριστουγεννιάτικο πρόγραμμα του ONE NEXT με εορταστικό περιεχόμενο.</desc>
-    <rating system="ONE NEXT"><value>Κ</value></rating>
-  </programme>
-
-</tv>
+<programme start="20261231234500 +0200" stop="20270101000000 +0200" channel="onenext">
+  <title lang="el">[Κ] ONE NEXT GAMING</title>
+  <rating system="ONE NEXT">
+    <value>Κ</value>
+  </rating>
+</programme>
+  </tv>
