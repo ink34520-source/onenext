@@ -58,3 +58,16 @@
   </rating>
 </programme>
   </tv>
+<programme start="20270101000000 +0200" stop="20270101000400 +0200" channel="onenext">
+    <title>[Κ] ONE NEXT: THE NEW YEAR 2027 SPECIAL</title>
+    <desc>Το πρωτοχρονιάτικο special του ONE NEXT για την υποδοχή του 2027.</desc>
+    <rating>
+        <value>Κ</value>
+    </rating>
+</programme>
+<programme start="20270101000400 +0200" stop="20270101235900 +0200" channel="onenext">
+    <title>[Κ] ONE NEXT XMAS</title>
+    <rating>
+        <value>Κ</value>
+    </rating>
+</programme>
