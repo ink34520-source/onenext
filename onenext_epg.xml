@@ -51,23 +51,23 @@
     <title lang="el">[Κ12] DARKRUSH LIVE</title>
     <rating system="ONE NEXT"><value>Κ12</value></rating>
   </programme>
-<programme start="20261231234500 +0200" stop="20270101000000 +0200" channel="onenext">
-  <title lang="el">[Κ] ONE NEXT GAMING</title>
-  <rating system="ONE NEXT">
-    <value>Κ</value>
-  </rating>
-</programme>
-  </tv>
-<programme start="20270101000000 +0200" stop="20270101000400 +0200" channel="onenext">
-    <title>[Κ] ONE NEXT: THE NEW YEAR 2027 SPECIAL</title>
-    <desc>Το πρωτοχρονιάτικο special του ONE NEXT για την υποδοχή του 2027.</desc>
-    <rating>
-        <value>Κ</value>
-    </rating>
-</programme>
-<programme start="20270101000400 +0200" stop="20270101235900 +0200" channel="onenext">
-    <title>[Κ] ONE NEXT XMAS</title>
-    <rating>
-        <value>Κ</value>
-    </rating>
-</programme>
+
+  <programme start="20261231234500 +0200" stop="20270101000000 +0200" channel="onenext">
+    <title lang="el">[Κ] ONE NEXT GAMING</title>
+    <rating system="ONE NEXT"><value>Κ</value></rating>
+  </programme>
+
+  <!-- 1 Ιανουαρίου -->
+  <programme start="20270101000000 +0200" stop="20270101000400 +0200" channel="onenext">
+    <title lang="el">[Κ] ONE NEXT: THE NEW YEAR 2027 SPECIAL</title>
+    <desc lang="el">Το πρωτοχρονιάτικο special του ONE NEXT για την υποδοχή του 2027.</desc>
+    <rating system="ONE NEXT"><value>Κ</value></rating>
+  </programme>
+
+  <programme start="20270101000400 +0200" stop="20270101235900 +0200" channel="onenext">
+    <title lang="el">[Κ] ONE NEXT XMAS</title>
+    <desc lang="el">Χριστουγεννιάτικο πρόγραμμα του ONE NEXT με εορταστικό περιεχόμενο.</desc>
+    <rating system="ONE NEXT"><value>Κ</value></rating>
+  </programme>
+
+</tv>
