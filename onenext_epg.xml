@@ -54,7 +54,26 @@
 
   <programme start="20261231234500 +0200" stop="20270101000000 +0200" channel="onenext">
     <title lang="el">[Κ] ONE NEXT GAMING</title>
-    <rating system="ONE NEXT"><value>Κ</value></rating>
+    <!-- 2 ΙΑΝΟΥΑΡΙΟΥ 2027 -->
+<programme start="20270102000000 +0200" stop="20270103000000 +0200" channel="onenext">
+  <title lang="el">[Κ] ONE NEXT XMAS</title>
+  <desc lang="el">Εορταστικό πρόγραμμα του ONE NEXT.</desc>
+  <rating system="ONE NEXT"><value>Κ</value></rating>
+</programme>
+
+<!-- 3 ΙΑΝΟΥΑΡΙΟΥ 2027 -->
+<programme start="20270103000000 +0200" stop="20270104000000 +0200" channel="onenext">
+  <title lang="el">[Κ] ONE NEXT XMAS</title>
+  <desc lang="el">Εορταστικό πρόγραμμα του ONE NEXT.</desc>
+  <rating system="ONE NEXT"><value>Κ</value></rating>
+</programme>
+
+<!-- 4 ΙΑΝΟΥΑΡΙΟΥ 2027 -->
+<programme start="20270104000000 +0200" stop="20270105000000 +0200" channel="onenext">
+  <title lang="el">[Κ] ONE NEXT XMAS</title>
+  <desc lang="el">Εορταστικό πρόγραμμα του ONE NEXT.</desc>
+  <rating system="ONE NEXT"><value>Κ</value></rating>
+</programme><rating system="ONE NEXT"><value>Κ</value></rating>
   </programme>
 
   <!-- 1 Ιανουαρίου -->
